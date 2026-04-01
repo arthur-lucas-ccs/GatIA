@@ -32,7 +32,7 @@
    - Dashboard de Uso e Custos: Implementamos um rastreamento granulado de tokens. O sistema
      calcula o custo estimado de cada turno da conversa em USD e mantém um saldo de sessão
      visível, permitindo que o desenvolvedor tenha controle total sobre seus gastos com APIs de
-     nuvem.
+     nuvem. 
    - Mascote ASCII Dinâmico: O GatIA não é apenas um nome; ele é representado por um mascote
      ASCII que muda de estado (descansando, alerta, processando), criando uma conexão mais
      amigável e "viva" com o desenvolvedor durante longas sessões de depuração.
